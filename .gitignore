@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+data/
+.cdp/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

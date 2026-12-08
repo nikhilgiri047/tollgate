@@ -1,0 +1,16 @@
+services:
+  tollgate:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      TOLLGATE_DATA_DIR: /data
+      TOLLGATE_DATABASE: /data/tollgate.db
+      TOLLGATE_PEPPER: ${TOLLGATE_PEPPER:-change-me-in-production}
+      TOLLGATE_SEED_DEMO: "true"
+    volumes:
+      - tollgate-data:/data
+    restart: unless-stopped
+
+volumes:
+  tollgate-data:
