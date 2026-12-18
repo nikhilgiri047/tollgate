@@ -66,6 +66,17 @@ Open-dev (no keys) for frictionless local use. Once a key exists, reads need `re
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nikhilgiri047/tollgate&type=Date)](https://star-history.com/#nikhilgiri047/tollgate&Date)
+
+
+## Badges
+
+![stars](https://img.shields.io/github/stars/nikhilgiri047/tollgate?style=social)
+![forks](https://img.shields.io/github/forks/nikhilgiri047/tollgate?style=social)
+![license](https://img.shields.io/github/license/nikhilgiri047/tollgate)
 ## License
 
 MIT
