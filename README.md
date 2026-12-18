@@ -1,5 +1,10 @@
 # Tollgate
 
+![tests](https://img.shields.io/badge/tests-?%20passing-brightgreen)
+![runtime deps](https://img.shields.io/badge/runtime%20deps-0-blue)
+![network](https://img.shields.io/badge/network-offline-lightgrey)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 Self-hosted feature flags.
 
 One binary. One SQLite file. No cloud account.
@@ -25,6 +30,9 @@ Then open http://127.0.0.1:8000.
 - Light and dark themes, strict CSP
 
 ## Why it matters
+
+## Contributing
+See CONTRIBUTING.md.
 
 Shipping code and shipping it to users are different decisions. Tollgate separates them: a flag wraps a code path, targeting decides who sees it, and the audit trail records who changed what and when.
 
